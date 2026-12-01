@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+data/
+ckpt/
+checkpoints/
+*.ckpt
+*.pt
+docs/report/contact.json
